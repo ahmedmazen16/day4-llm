@@ -1,0 +1,8 @@
+# Virtual environment (big, machine-specific — never commit)
+.venv/
+
+# Secrets — your API key lives here
+.env
+
+# Python bytecode cache
+__pycache__/
